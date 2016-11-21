@@ -6,6 +6,7 @@ of the txt file in which you have the desired text.
 
 """
 
+import utils.session
 import pprint
 import collections
 
